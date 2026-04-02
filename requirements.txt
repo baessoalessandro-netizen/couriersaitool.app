@@ -1,5 +1,7 @@
 fastapi
 uvicorn
-python-multipart
 pandas
+numpy
 openpyxl
+python-multipart
+PyMuPDF==1.23.26
